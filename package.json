@@ -1,0 +1,17 @@
+{
+  "name": "akamai-kv-playground",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "mock": "node ./src/server.js",
+    "seed:example": "node ./src/tools/seed-example.js",
+    "run:mock": "USE_MOCK=true node ./src/main.js",
+    "run:real": "USE_MOCK=false node ./src/main.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.19.2"
+  }
+}
